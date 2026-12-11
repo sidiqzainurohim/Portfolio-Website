@@ -1,6 +1,14 @@
 import { motion } from "framer-motion";
 import gambar1 from "../assets/img/gambar1.svg";
 
+import html from "../assets/img/html.svg";
+import css from "../assets/img/css.svg";
+import javascript from "../assets/img/javascript.svg";
+import react from "../assets/img/react.svg";
+import tailwind from "../assets/img/tailwind.svg";
+import php from "../assets/img/php.svg";
+import mysql from "../assets/img/mysql.svg";
+
 const About = () => {
   const Skills = [
     { link: html, alt: "HTML" },
