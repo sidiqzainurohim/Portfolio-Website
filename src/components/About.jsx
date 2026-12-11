@@ -1,14 +1,15 @@
 import { motion } from "framer-motion";
+import gambar1 from "../assets/img/gambar1.svg";
 
 const About = () => {
-  let Skills = [
-    { link: "src/assets/img/html.svg", alt: "HTML" },
-    { link: "src/assets/img/css.svg", alt: "CSS" },
-    { link: "src/assets/img/javascript.svg", alt: "Javascript" },
-    { link: "src/assets/img/react.svg", alt: "React" },
-    { link: "src/assets/img/tailwind.svg", alt: "Tailwind" },
-    { link: "src/assets/img/php.svg", alt: "PHP" },
-    { link: "src/assets/img/mysql.svg", alt: "Mysql" },
+  const Skills = [
+    { link: html, alt: "HTML" },
+    { link: css, alt: "CSS" },
+    { link: javascript, alt: "Javascript" },
+    { link: react, alt: "React" },
+    { link: tailwind, alt: "Tailwind" },
+    { link: php, alt: "PHP" },
+    { link: mysql, alt: "Mysql" },
   ];
   return (
     <>
@@ -54,7 +55,7 @@ const About = () => {
                 initial={{ opacity: 0, x: -50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 1, delay: 0.5 }}
-                src="src/assets/img/gambar1.svg"
+                src={gambar1}
                 alt="gambar1"
                 className="w-70 sm:-translate-x-5 lg:w-90"
               />
