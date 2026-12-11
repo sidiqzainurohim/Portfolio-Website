@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import profile from "../assets/img/fotoProfilUpdate.jpeg";
 
 const Hero = () => {
   let SosmedLink = [
@@ -75,7 +76,7 @@ const Hero = () => {
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
                 transition={{ duration: 2, delay: 1.5 }}
-                src="src/assets/img/fotoProfilUpdate.jpeg"
+                src={profile}
                 alt="Foto Profil"
                 className="w-full h-full object-cover rounded-full p-2"
               />
